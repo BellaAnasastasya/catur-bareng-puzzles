@@ -1,0 +1,4960 @@
+{
+  "total": 100000,
+  "levels": 100,
+  "perLevel": 1000,
+  "sources": {
+    "lichess": 99920,
+    "stockfish": 80
+  },
+  "targetStockfishPercent": 0.0,
+  "difficulty": "disjoint rating-ranked candidate bands; Stockfish ratings are estimates",
+  "uniquePositions": 100000,
+  "files": [
+    {
+      "file": "level-001.json",
+      "level": 1,
+      "count": 1000,
+      "minRating": 650,
+      "maxRating": 702,
+      "pieces": {
+        "n": 185,
+        "q": 195,
+        "b": 164,
+        "r": 196,
+        "p": 189,
+        "k": 71
+      },
+      "themes": {
+        "fork": 115,
+        "hangingPiece": 99,
+        "discoveredAttack": 56,
+        "pin": 15,
+        "mateIn2": 99,
+        "quietMove": 57,
+        "skewer": 43,
+        "mateIn1": 115,
+        "endgame": 107,
+        "other": 66,
+        "mateIn3": 34,
+        "promotion": 95,
+        "deflection": 10,
+        "sacrifice": 67,
+        "zugzwang": 5,
+        "defensiveMove": 8,
+        "mateIn4": 1,
+        "attraction": 3,
+        "trappedPiece": 3,
+        "clearance": 2
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": []
+    },
+    {
+      "file": "level-002.json",
+      "level": 2,
+      "count": 1000,
+      "minRating": 702,
+      "maxRating": 752,
+      "pieces": {
+        "n": 188,
+        "b": 167,
+        "q": 189,
+        "r": 189,
+        "p": 181,
+        "k": 86
+      },
+      "themes": {
+        "fork": 100,
+        "mateIn1": 100,
+        "hangingPiece": 100,
+        "mateIn2": 100,
+        "quietMove": 27,
+        "skewer": 63,
+        "discoveredAttack": 99,
+        "promotion": 74,
+        "sacrifice": 73,
+        "other": 67,
+        "zugzwang": 11,
+        "mateIn3": 21,
+        "endgame": 105,
+        "pin": 20,
+        "defensiveMove": 14,
+        "deflection": 17,
+        "trappedPiece": 2,
+        "attraction": 4,
+        "clearance": 2,
+        "interference": 1
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-003.json",
+      "level": 3,
+      "count": 1000,
+      "minRating": 752,
+      "maxRating": 797,
+      "pieces": {
+        "r": 186,
+        "k": 98,
+        "n": 185,
+        "q": 186,
+        "p": 180,
+        "b": 165
+      },
+      "themes": {
+        "defensiveMove": 13,
+        "endgame": 104,
+        "mateIn1": 97,
+        "fork": 97,
+        "other": 73,
+        "discoveredAttack": 96,
+        "skewer": 72,
+        "pin": 32,
+        "mateIn2": 98,
+        "interference": 1,
+        "promotion": 76,
+        "hangingPiece": 97,
+        "sacrifice": 47,
+        "quietMove": 31,
+        "mateIn3": 27,
+        "zugzwang": 11,
+        "mateIn4": 1,
+        "deflection": 16,
+        "clearance": 7,
+        "attraction": 2,
+        "intermezzo": 2
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-004.json",
+      "level": 4,
+      "count": 1000,
+      "minRating": 797,
+      "maxRating": 826,
+      "pieces": {
+        "n": 184,
+        "p": 184,
+        "k": 95,
+        "b": 165,
+        "r": 188,
+        "q": 184
+      },
+      "themes": {
+        "discoveredAttack": 91,
+        "mateIn1": 95,
+        "defensiveMove": 7,
+        "fork": 95,
+        "promotion": 63,
+        "endgame": 94,
+        "hangingPiece": 90,
+        "mateIn2": 94,
+        "trappedPiece": 1,
+        "quietMove": 28,
+        "skewer": 90,
+        "mateIn3": 32,
+        "sacrifice": 43,
+        "pin": 35,
+        "other": 90,
+        "deflection": 29,
+        "zugzwang": 11,
+        "clearance": 6,
+        "attraction": 5,
+        "intermezzo": 1
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-005.json",
+      "level": 5,
+      "count": 1000,
+      "minRating": 826,
+      "maxRating": 854,
+      "pieces": {
+        "p": 182,
+        "r": 184,
+        "n": 182,
+        "k": 107,
+        "b": 163,
+        "q": 182
+      },
+      "themes": {
+        "hangingPiece": 88,
+        "mateIn2": 92,
+        "mateIn3": 27,
+        "skewer": 88,
+        "fork": 91,
+        "endgame": 92,
+        "discoveredAttack": 89,
+        "other": 88,
+        "intermezzo": 5,
+        "pin": 47,
+        "promotion": 53,
+        "quietMove": 31,
+        "mateIn1": 92,
+        "sacrifice": 54,
+        "zugzwang": 5,
+        "deflection": 30,
+        "defensiveMove": 16,
+        "clearance": 6,
+        "attraction": 4,
+        "trappedPiece": 1,
+        "interference": 1
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-006.json",
+      "level": 6,
+      "count": 1000,
+      "minRating": 854,
+      "maxRating": 881,
+      "pieces": {
+        "p": 187,
+        "b": 168,
+        "n": 187,
+        "r": 188,
+        "q": 187,
+        "k": 83
+      },
+      "themes": {
+        "discoveredAttack": 85,
+        "mateIn2": 87,
+        "hangingPiece": 76,
+        "mateIn1": 87,
+        "mateIn3": 38,
+        "other": 85,
+        "deflection": 51,
+        "sacrifice": 47,
+        "skewer": 86,
+        "pin": 47,
+        "promotion": 60,
+        "fork": 88,
+        "endgame": 87,
+        "clearance": 9,
+        "defensiveMove": 23,
+        "quietMove": 26,
+        "attraction": 7,
+        "trappedPiece": 1,
+        "zugzwang": 8,
+        "intermezzo": 2
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-007.json",
+      "level": 7,
+      "count": 1000,
+      "minRating": 881,
+      "maxRating": 905,
+      "pieces": {
+        "r": 185,
+        "n": 184,
+        "b": 163,
+        "p": 184,
+        "q": 184,
+        "k": 100
+      },
+      "themes": {
+        "skewer": 79,
+        "pin": 62,
+        "promotion": 74,
+        "deflection": 61,
+        "zugzwang": 14,
+        "hangingPiece": 81,
+        "mateIn2": 81,
+        "endgame": 82,
+        "other": 81,
+        "discoveredAttack": 81,
+        "mateIn1": 81,
+        "fork": 82,
+        "defensiveMove": 27,
+        "attraction": 5,
+        "mateIn3": 35,
+        "clearance": 10,
+        "quietMove": 21,
+        "sacrifice": 29,
+        "trappedPiece": 5,
+        "intermezzo": 8,
+        "interference": 1
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-008.json",
+      "level": 8,
+      "count": 1000,
+      "minRating": 905,
+      "maxRating": 925,
+      "pieces": {
+        "n": 184,
+        "p": 184,
+        "r": 184,
+        "b": 163,
+        "k": 101,
+        "q": 184
+      },
+      "themes": {
+        "other": 81,
+        "discoveredAttack": 82,
+        "skewer": 81,
+        "hangingPiece": 66,
+        "defensiveMove": 31,
+        "promotion": 51,
+        "endgame": 82,
+        "quietMove": 24,
+        "pin": 71,
+        "mateIn1": 82,
+        "fork": 82,
+        "sacrifice": 35,
+        "deflection": 69,
+        "mateIn2": 82,
+        "mateIn3": 43,
+        "clearance": 10,
+        "attraction": 6,
+        "zugzwang": 13,
+        "trappedPiece": 1,
+        "intermezzo": 7,
+        "interference": 1
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-009.json",
+      "level": 9,
+      "count": 1000,
+      "minRating": 925,
+      "maxRating": 944,
+      "pieces": {
+        "k": 80,
+        "n": 188,
+        "p": 188,
+        "b": 168,
+        "q": 188,
+        "r": 188
+      },
+      "themes": {
+        "endgame": 79,
+        "mateIn1": 79,
+        "trappedPiece": 3,
+        "deflection": 71,
+        "discoveredAttack": 79,
+        "mateIn2": 78,
+        "hangingPiece": 52,
+        "mateIn3": 48,
+        "pin": 78,
+        "defensiveMove": 28,
+        "promotion": 58,
+        "fork": 79,
+        "sacrifice": 50,
+        "attraction": 6,
+        "other": 79,
+        "zugzwang": 14,
+        "skewer": 70,
+        "mateIn4": 2,
+        "quietMove": 22,
+        "clearance": 12,
+        "intermezzo": 10,
+        "interference": 3
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-010.json",
+      "level": 10,
+      "count": 1000,
+      "minRating": 944,
+      "maxRating": 962,
+      "pieces": {
+        "k": 96,
+        "q": 185,
+        "p": 185,
+        "r": 185,
+        "b": 164,
+        "n": 185
+      },
+      "themes": {
+        "quietMove": 26,
+        "mateIn2": 74,
+        "endgame": 74,
+        "mateIn1": 74,
+        "pin": 73,
+        "skewer": 73,
+        "promotion": 58,
+        "discoveredAttack": 73,
+        "sacrifice": 57,
+        "other": 74,
+        "hangingPiece": 72,
+        "deflection": 73,
+        "defensiveMove": 26,
+        "attraction": 11,
+        "fork": 74,
+        "mateIn3": 50,
+        "zugzwang": 12,
+        "trappedPiece": 1,
+        "intermezzo": 17,
+        "mateIn4": 1,
+        "clearance": 7
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 501,
+        "b": 499
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-011.json",
+      "level": 11,
+      "count": 1000,
+      "minRating": 962,
+      "maxRating": 979,
+      "pieces": {
+        "b": 162,
+        "n": 183,
+        "q": 182,
+        "r": 183,
+        "k": 107,
+        "p": 183
+      },
+      "themes": {
+        "discoveredAttack": 72,
+        "sacrifice": 69,
+        "other": 71,
+        "pin": 72,
+        "mateIn1": 72,
+        "interference": 2,
+        "fork": 72,
+        "mateIn2": 71,
+        "defensiveMove": 34,
+        "clearance": 10,
+        "mateIn3": 50,
+        "endgame": 72,
+        "skewer": 71,
+        "promotion": 50,
+        "zugzwang": 15,
+        "deflection": 71,
+        "intermezzo": 15,
+        "hangingPiece": 71,
+        "quietMove": 28,
+        "attraction": 5,
+        "trappedPiece": 7
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-012.json",
+      "level": 12,
+      "count": 1000,
+      "minRating": 979,
+      "maxRating": 997,
+      "pieces": {
+        "p": 181,
+        "b": 161,
+        "r": 180,
+        "k": 116,
+        "q": 181,
+        "n": 181
+      },
+      "themes": {
+        "quietMove": 29,
+        "pin": 68,
+        "sacrifice": 57,
+        "mateIn3": 40,
+        "trappedPiece": 4,
+        "mateIn2": 69,
+        "other": 69,
+        "mateIn1": 69,
+        "endgame": 78,
+        "deflection": 69,
+        "clearance": 25,
+        "promotion": 69,
+        "hangingPiece": 69,
+        "attraction": 9,
+        "intermezzo": 12,
+        "fork": 69,
+        "skewer": 69,
+        "discoveredAttack": 68,
+        "defensiveMove": 44,
+        "zugzwang": 12,
+        "mateIn4": 1,
+        "interference": 1
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-013.json",
+      "level": 13,
+      "count": 1000,
+      "minRating": 997,
+      "maxRating": 1017,
+      "pieces": {
+        "p": 184,
+        "b": 163,
+        "r": 184,
+        "k": 101,
+        "q": 184,
+        "n": 184
+      },
+      "themes": {
+        "discoveredAttack": 73,
+        "clearance": 16,
+        "fork": 73,
+        "mateIn2": 73,
+        "endgame": 73,
+        "sacrifice": 72,
+        "deflection": 71,
+        "mateIn1": 73,
+        "skewer": 71,
+        "pin": 73,
+        "other": 72,
+        "hangingPiece": 72,
+        "intermezzo": 11,
+        "promotion": 49,
+        "defensiveMove": 32,
+        "quietMove": 26,
+        "mateIn3": 35,
+        "zugzwang": 9,
+        "attraction": 19,
+        "trappedPiece": 4,
+        "interference": 2,
+        "mateIn4": 1
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 501,
+        "b": 499
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-014.json",
+      "level": 14,
+      "count": 1000,
+      "minRating": 1017,
+      "maxRating": 1038,
+      "pieces": {
+        "p": 181,
+        "r": 181,
+        "n": 181,
+        "b": 161,
+        "q": 181,
+        "k": 115
+      },
+      "themes": {
+        "promotion": 44,
+        "sacrifice": 69,
+        "discoveredAttack": 69,
+        "mateIn2": 69,
+        "other": 70,
+        "endgame": 78,
+        "pin": 69,
+        "hangingPiece": 61,
+        "defensiveMove": 46,
+        "zugzwang": 14,
+        "attraction": 11,
+        "mateIn1": 70,
+        "deflection": 70,
+        "clearance": 18,
+        "quietMove": 24,
+        "mateIn3": 42,
+        "skewer": 69,
+        "fork": 70,
+        "trappedPiece": 14,
+        "intermezzo": 16,
+        "interference": 6,
+        "mateIn4": 1
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-015.json",
+      "level": 15,
+      "count": 1000,
+      "minRating": 1038,
+      "maxRating": 1058,
+      "pieces": {
+        "r": 185,
+        "n": 185,
+        "k": 94,
+        "p": 185,
+        "q": 186,
+        "b": 165
+      },
+      "themes": {
+        "endgame": 69,
+        "sacrifice": 65,
+        "promotion": 64,
+        "pin": 69,
+        "fork": 68,
+        "skewer": 68,
+        "zugzwang": 12,
+        "quietMove": 24,
+        "defensiveMove": 49,
+        "hangingPiece": 68,
+        "other": 68,
+        "attraction": 17,
+        "mateIn1": 69,
+        "mateIn2": 69,
+        "intermezzo": 15,
+        "discoveredAttack": 69,
+        "deflection": 69,
+        "clearance": 18,
+        "mateIn3": 40,
+        "trappedPiece": 8,
+        "interference": 1,
+        "mateIn4": 1
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-016.json",
+      "level": 16,
+      "count": 1000,
+      "minRating": 1058,
+      "maxRating": 1076,
+      "pieces": {
+        "p": 183,
+        "b": 163,
+        "n": 184,
+        "r": 184,
+        "q": 183,
+        "k": 103
+      },
+      "themes": {
+        "fork": 67,
+        "skewer": 67,
+        "sacrifice": 68,
+        "attraction": 23,
+        "deflection": 67,
+        "pin": 67,
+        "defensiveMove": 48,
+        "other": 67,
+        "discoveredAttack": 68,
+        "zugzwang": 16,
+        "hangingPiece": 64,
+        "trappedPiece": 11,
+        "mateIn1": 67,
+        "mateIn4": 6,
+        "endgame": 67,
+        "mateIn2": 67,
+        "promotion": 48,
+        "clearance": 13,
+        "intermezzo": 20,
+        "mateIn3": 52,
+        "quietMove": 22,
+        "interference": 5
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-017.json",
+      "level": 17,
+      "count": 1000,
+      "minRating": 1076,
+      "maxRating": 1093,
+      "pieces": {
+        "b": 161,
+        "n": 181,
+        "r": 182,
+        "k": 112,
+        "q": 182,
+        "p": 182
+      },
+      "themes": {
+        "deflection": 70,
+        "fork": 71,
+        "zugzwang": 19,
+        "mateIn1": 71,
+        "attraction": 20,
+        "discoveredAttack": 71,
+        "endgame": 71,
+        "other": 71,
+        "mateIn2": 71,
+        "promotion": 51,
+        "mateIn3": 34,
+        "defensiveMove": 56,
+        "skewer": 71,
+        "hangingPiece": 46,
+        "sacrifice": 70,
+        "intermezzo": 13,
+        "pin": 71,
+        "trappedPiece": 3,
+        "quietMove": 25,
+        "clearance": 15,
+        "interference": 9,
+        "mateIn4": 1
+      },
+      "sources": {
+        "lichess": 998,
+        "stockfish": 2
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-018.json",
+      "level": 18,
+      "count": 1000,
+      "minRating": 1093,
+      "maxRating": 1109,
+      "pieces": {
+        "k": 113,
+        "r": 181,
+        "p": 182,
+        "n": 181,
+        "b": 161,
+        "q": 182
+      },
+      "themes": {
+        "promotion": 43,
+        "fork": 70,
+        "deflection": 70,
+        "intermezzo": 14,
+        "discoveredAttack": 70,
+        "skewer": 66,
+        "defensiveMove": 51,
+        "endgame": 72,
+        "pin": 70,
+        "mateIn1": 70,
+        "mateIn3": 40,
+        "other": 71,
+        "sacrifice": 70,
+        "hangingPiece": 67,
+        "mateIn2": 70,
+        "zugzwang": 17,
+        "quietMove": 26,
+        "interference": 7,
+        "trappedPiece": 12,
+        "clearance": 10,
+        "attraction": 12,
+        "mateIn4": 2
+      },
+      "sources": {
+        "lichess": 998,
+        "stockfish": 2
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-019.json",
+      "level": 19,
+      "count": 1000,
+      "minRating": 1110,
+      "maxRating": 1124,
+      "pieces": {
+        "r": 185,
+        "q": 185,
+        "p": 185,
+        "k": 96,
+        "b": 164,
+        "n": 185
+      },
+      "themes": {
+        "discoveredAttack": 69,
+        "attraction": 21,
+        "skewer": 68,
+        "other": 69,
+        "intermezzo": 19,
+        "defensiveMove": 48,
+        "hangingPiece": 63,
+        "sacrifice": 68,
+        "mateIn2": 69,
+        "endgame": 69,
+        "mateIn3": 32,
+        "zugzwang": 20,
+        "deflection": 68,
+        "fork": 69,
+        "mateIn1": 69,
+        "pin": 68,
+        "promotion": 44,
+        "clearance": 17,
+        "quietMove": 28,
+        "interference": 6,
+        "trappedPiece": 16
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": []
+    },
+    {
+      "file": "level-020.json",
+      "level": 20,
+      "count": 1000,
+      "minRating": 1124,
+      "maxRating": 1137,
+      "pieces": {
+        "r": 180,
+        "k": 118,
+        "n": 181,
+        "p": 180,
+        "q": 180,
+        "b": 161
+      },
+      "themes": {
+        "pin": 61,
+        "endgame": 67,
+        "attraction": 41,
+        "discoveredAttack": 61,
+        "mateIn2": 61,
+        "deflection": 61,
+        "clearance": 23,
+        "zugzwang": 15,
+        "promotion": 56,
+        "hangingPiece": 58,
+        "sacrifice": 61,
+        "fork": 62,
+        "defensiveMove": 60,
+        "other": 61,
+        "skewer": 59,
+        "mateIn1": 61,
+        "mateIn3": 50,
+        "intermezzo": 20,
+        "trappedPiece": 16,
+        "quietMove": 39,
+        "interference": 6,
+        "mateIn4": 1
+      },
+      "sources": {
+        "lichess": 998,
+        "stockfish": 2
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-021.json",
+      "level": 21,
+      "count": 1000,
+      "minRating": 1137,
+      "maxRating": 1150,
+      "pieces": {
+        "r": 182,
+        "n": 181,
+        "k": 114,
+        "b": 161,
+        "p": 181,
+        "q": 181
+      },
+      "themes": {
+        "mateIn3": 38,
+        "sacrifice": 62,
+        "quietMove": 31,
+        "deflection": 63,
+        "promotion": 62,
+        "hangingPiece": 61,
+        "intermezzo": 30,
+        "mateIn2": 63,
+        "attraction": 38,
+        "endgame": 72,
+        "fork": 62,
+        "mateIn1": 62,
+        "other": 62,
+        "skewer": 62,
+        "discoveredAttack": 62,
+        "pin": 62,
+        "defensiveMove": 48,
+        "zugzwang": 19,
+        "clearance": 24,
+        "trappedPiece": 11,
+        "interference": 6
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 499,
+        "w": 501
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-022.json",
+      "level": 22,
+      "count": 1000,
+      "minRating": 1150,
+      "maxRating": 1162,
+      "pieces": {
+        "r": 181,
+        "q": 180,
+        "p": 180,
+        "b": 161,
+        "k": 118,
+        "n": 180
+      },
+      "themes": {
+        "sacrifice": 63,
+        "fork": 63,
+        "mateIn3": 45,
+        "promotion": 50,
+        "hangingPiece": 63,
+        "deflection": 63,
+        "pin": 63,
+        "endgame": 70,
+        "trappedPiece": 9,
+        "intermezzo": 27,
+        "discoveredAttack": 63,
+        "skewer": 63,
+        "defensiveMove": 59,
+        "other": 63,
+        "zugzwang": 18,
+        "clearance": 20,
+        "mateIn1": 63,
+        "mateIn2": 63,
+        "attraction": 35,
+        "quietMove": 31,
+        "mateIn4": 2,
+        "interference": 4
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-023.json",
+      "level": 23,
+      "count": 1000,
+      "minRating": 1162,
+      "maxRating": 1174,
+      "pieces": {
+        "n": 181,
+        "b": 161,
+        "p": 180,
+        "q": 180,
+        "r": 180,
+        "k": 118
+      },
+      "themes": {
+        "mateIn1": 64,
+        "other": 64,
+        "fork": 64,
+        "deflection": 63,
+        "mateIn2": 64,
+        "intermezzo": 20,
+        "pin": 63,
+        "defensiveMove": 64,
+        "endgame": 70,
+        "mateIn3": 39,
+        "mateIn4": 3,
+        "promotion": 60,
+        "skewer": 63,
+        "hangingPiece": 63,
+        "discoveredAttack": 64,
+        "quietMove": 19,
+        "sacrifice": 64,
+        "clearance": 14,
+        "attraction": 38,
+        "zugzwang": 16,
+        "trappedPiece": 14,
+        "interference": 7
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-024.json",
+      "level": 24,
+      "count": 1000,
+      "minRating": 1174,
+      "maxRating": 1186,
+      "pieces": {
+        "b": 160,
+        "p": 180,
+        "r": 180,
+        "k": 118,
+        "q": 181,
+        "n": 181
+      },
+      "themes": {
+        "other": 62,
+        "hangingPiece": 62,
+        "mateIn3": 42,
+        "defensiveMove": 56,
+        "attraction": 31,
+        "mateIn2": 62,
+        "pin": 62,
+        "intermezzo": 22,
+        "fork": 62,
+        "deflection": 62,
+        "clearance": 25,
+        "sacrifice": 62,
+        "zugzwang": 24,
+        "discoveredAttack": 62,
+        "skewer": 61,
+        "endgame": 68,
+        "promotion": 60,
+        "quietMove": 30,
+        "mateIn1": 62,
+        "trappedPiece": 14,
+        "interference": 6,
+        "mateIn4": 3
+      },
+      "sources": {
+        "lichess": 998,
+        "stockfish": 2
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-025.json",
+      "level": 25,
+      "count": 1000,
+      "minRating": 1187,
+      "maxRating": 1200,
+      "pieces": {
+        "k": 118,
+        "r": 181,
+        "b": 161,
+        "n": 180,
+        "q": 180,
+        "p": 180
+      },
+      "themes": {
+        "endgame": 67,
+        "deflection": 61,
+        "pin": 61,
+        "quietMove": 28,
+        "skewer": 61,
+        "attraction": 56,
+        "mateIn3": 56,
+        "clearance": 13,
+        "other": 62,
+        "defensiveMove": 61,
+        "discoveredAttack": 61,
+        "promotion": 58,
+        "hangingPiece": 61,
+        "fork": 62,
+        "mateIn2": 61,
+        "zugzwang": 12,
+        "mateIn1": 61,
+        "intermezzo": 19,
+        "trappedPiece": 13,
+        "sacrifice": 61,
+        "interference": 4,
+        "mateIn4": 1
+      },
+      "sources": {
+        "lichess": 998,
+        "stockfish": 2
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": []
+    },
+    {
+      "file": "level-026.json",
+      "level": 26,
+      "count": 1000,
+      "minRating": 1201,
+      "maxRating": 1219,
+      "pieces": {
+        "k": 103,
+        "q": 183,
+        "p": 183,
+        "n": 184,
+        "b": 163,
+        "r": 184
+      },
+      "themes": {
+        "defensiveMove": 57,
+        "sacrifice": 61,
+        "pin": 62,
+        "attraction": 52,
+        "fork": 62,
+        "quietMove": 32,
+        "promotion": 47,
+        "skewer": 61,
+        "mateIn2": 62,
+        "other": 62,
+        "hangingPiece": 58,
+        "zugzwang": 20,
+        "mateIn1": 61,
+        "intermezzo": 25,
+        "deflection": 61,
+        "mateIn3": 44,
+        "discoveredAttack": 62,
+        "endgame": 62,
+        "trappedPiece": 27,
+        "interference": 4,
+        "clearance": 12,
+        "mateIn4": 5,
+        "mateIn5": 1
+      },
+      "sources": {
+        "lichess": 998,
+        "stockfish": 2
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": []
+    },
+    {
+      "file": "level-027.json",
+      "level": 27,
+      "count": 1000,
+      "minRating": 1219,
+      "maxRating": 1236,
+      "pieces": {
+        "k": 119,
+        "r": 180,
+        "n": 180,
+        "q": 181,
+        "p": 180,
+        "b": 160
+      },
+      "themes": {
+        "hangingPiece": 58,
+        "promotion": 57,
+        "sacrifice": 57,
+        "deflection": 57,
+        "attraction": 52,
+        "discoveredAttack": 57,
+        "other": 58,
+        "mateIn3": 52,
+        "fork": 58,
+        "endgame": 61,
+        "skewer": 57,
+        "defensiveMove": 57,
+        "mateIn2": 58,
+        "intermezzo": 24,
+        "mateIn1": 58,
+        "pin": 57,
+        "quietMove": 39,
+        "clearance": 21,
+        "trappedPiece": 20,
+        "zugzwang": 25,
+        "interference": 10,
+        "mateIn4": 7
+      },
+      "sources": {
+        "lichess": 998,
+        "stockfish": 2
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-028.json",
+      "level": 28,
+      "count": 1000,
+      "minRating": 1236,
+      "maxRating": 1254,
+      "pieces": {
+        "b": 160,
+        "r": 180,
+        "p": 180,
+        "q": 181,
+        "n": 181,
+        "k": 118
+      },
+      "themes": {
+        "trappedPiece": 32,
+        "fork": 60,
+        "interference": 14,
+        "mateIn1": 59,
+        "hangingPiece": 60,
+        "other": 60,
+        "pin": 59,
+        "defensiveMove": 56,
+        "skewer": 59,
+        "mateIn2": 60,
+        "promotion": 53,
+        "deflection": 59,
+        "attraction": 52,
+        "endgame": 66,
+        "sacrifice": 60,
+        "discoveredAttack": 60,
+        "mateIn3": 41,
+        "zugzwang": 19,
+        "intermezzo": 24,
+        "quietMove": 33,
+        "clearance": 11,
+        "mateIn4": 2,
+        "mateIn5": 1
+      },
+      "sources": {
+        "lichess": 998,
+        "stockfish": 2
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-029.json",
+      "level": 29,
+      "count": 1000,
+      "minRating": 1254,
+      "maxRating": 1271,
+      "pieces": {
+        "q": 180,
+        "b": 160,
+        "n": 180,
+        "k": 119,
+        "p": 180,
+        "r": 181
+      },
+      "themes": {
+        "skewer": 60,
+        "trappedPiece": 21,
+        "pin": 61,
+        "mateIn1": 61,
+        "defensiveMove": 61,
+        "endgame": 65,
+        "fork": 61,
+        "other": 61,
+        "mateIn2": 61,
+        "intermezzo": 32,
+        "sacrifice": 60,
+        "hangingPiece": 60,
+        "zugzwang": 20,
+        "deflection": 60,
+        "attraction": 61,
+        "discoveredAttack": 61,
+        "mateIn3": 31,
+        "quietMove": 30,
+        "promotion": 52,
+        "clearance": 12,
+        "interference": 6,
+        "mateIn4": 3
+      },
+      "sources": {
+        "lichess": 998,
+        "stockfish": 2
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-030.json",
+      "level": 30,
+      "count": 1000,
+      "minRating": 1271,
+      "maxRating": 1288,
+      "pieces": {
+        "p": 183,
+        "b": 163,
+        "n": 184,
+        "r": 184,
+        "q": 184,
+        "k": 102
+      },
+      "themes": {
+        "defensiveMove": 57,
+        "intermezzo": 28,
+        "hangingPiece": 57,
+        "skewer": 58,
+        "mateIn2": 58,
+        "other": 58,
+        "fork": 58,
+        "quietMove": 39,
+        "trappedPiece": 36,
+        "deflection": 57,
+        "mateIn3": 41,
+        "promotion": 50,
+        "clearance": 25,
+        "attraction": 57,
+        "pin": 58,
+        "endgame": 58,
+        "mateIn1": 57,
+        "sacrifice": 58,
+        "discoveredAttack": 58,
+        "interference": 12,
+        "zugzwang": 19,
+        "mateIn4": 1
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-031.json",
+      "level": 31,
+      "count": 1000,
+      "minRating": 1288,
+      "maxRating": 1304,
+      "pieces": {
+        "k": 119,
+        "q": 181,
+        "n": 180,
+        "r": 180,
+        "p": 180,
+        "b": 160
+      },
+      "themes": {
+        "endgame": 66,
+        "promotion": 44,
+        "sacrifice": 63,
+        "discoveredAttack": 62,
+        "other": 63,
+        "deflection": 62,
+        "fork": 63,
+        "skewer": 59,
+        "quietMove": 35,
+        "mateIn1": 63,
+        "pin": 63,
+        "mateIn3": 39,
+        "mateIn2": 63,
+        "defensiveMove": 62,
+        "trappedPiece": 32,
+        "intermezzo": 34,
+        "zugzwang": 14,
+        "clearance": 14,
+        "attraction": 45,
+        "hangingPiece": 45,
+        "interference": 6,
+        "mateIn4": 3
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-032.json",
+      "level": 32,
+      "count": 1000,
+      "minRating": 1304,
+      "maxRating": 1321,
+      "pieces": {
+        "n": 181,
+        "p": 182,
+        "b": 161,
+        "r": 182,
+        "k": 112,
+        "q": 182
+      },
+      "themes": {
+        "mateIn1": 60,
+        "other": 60,
+        "pin": 60,
+        "skewer": 59,
+        "promotion": 44,
+        "mateIn2": 61,
+        "discoveredAttack": 60,
+        "fork": 60,
+        "deflection": 60,
+        "endgame": 61,
+        "mateIn3": 33,
+        "intermezzo": 35,
+        "defensiveMove": 60,
+        "hangingPiece": 61,
+        "trappedPiece": 30,
+        "attraction": 60,
+        "clearance": 10,
+        "zugzwang": 25,
+        "quietMove": 34,
+        "sacrifice": 61,
+        "mateIn4": 1,
+        "interference": 5
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-033.json",
+      "level": 33,
+      "count": 1000,
+      "minRating": 1321,
+      "maxRating": 1336,
+      "pieces": {
+        "r": 181,
+        "b": 161,
+        "n": 181,
+        "k": 115,
+        "q": 181,
+        "p": 181
+      },
+      "themes": {
+        "sacrifice": 57,
+        "intermezzo": 34,
+        "mateIn1": 57,
+        "pin": 57,
+        "discoveredAttack": 58,
+        "trappedPiece": 48,
+        "fork": 57,
+        "hangingPiece": 56,
+        "skewer": 56,
+        "quietMove": 41,
+        "promotion": 44,
+        "deflection": 57,
+        "clearance": 13,
+        "endgame": 68,
+        "attraction": 57,
+        "other": 57,
+        "interference": 7,
+        "defensiveMove": 56,
+        "zugzwang": 23,
+        "mateIn3": 35,
+        "mateIn2": 57,
+        "mateIn4": 5
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-034.json",
+      "level": 34,
+      "count": 1000,
+      "minRating": 1336,
+      "maxRating": 1351,
+      "pieces": {
+        "b": 162,
+        "p": 183,
+        "n": 183,
+        "k": 106,
+        "q": 183,
+        "r": 183
+      },
+      "themes": {
+        "trappedPiece": 41,
+        "quietMove": 52,
+        "pin": 58,
+        "defensiveMove": 57,
+        "endgame": 58,
+        "discoveredAttack": 59,
+        "other": 59,
+        "intermezzo": 28,
+        "promotion": 52,
+        "attraction": 57,
+        "mateIn2": 58,
+        "fork": 59,
+        "skewer": 57,
+        "hangingPiece": 58,
+        "mateIn1": 58,
+        "deflection": 58,
+        "mateIn3": 35,
+        "zugzwang": 13,
+        "sacrifice": 58,
+        "interference": 6,
+        "mateIn4": 3,
+        "clearance": 16
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-035.json",
+      "level": 35,
+      "count": 1000,
+      "minRating": 1351,
+      "maxRating": 1367,
+      "pieces": {
+        "p": 182,
+        "q": 182,
+        "n": 181,
+        "b": 161,
+        "r": 182,
+        "k": 112
+      },
+      "themes": {
+        "promotion": 57,
+        "fork": 58,
+        "sacrifice": 57,
+        "quietMove": 52,
+        "mateIn2": 57,
+        "trappedPiece": 28,
+        "skewer": 58,
+        "discoveredAttack": 58,
+        "endgame": 59,
+        "attraction": 57,
+        "hangingPiece": 58,
+        "clearance": 22,
+        "mateIn3": 45,
+        "deflection": 58,
+        "defensiveMove": 58,
+        "intermezzo": 27,
+        "pin": 57,
+        "other": 58,
+        "mateIn1": 58,
+        "zugzwang": 11,
+        "mateIn4": 3,
+        "interference": 4
+      },
+      "sources": {
+        "stockfish": 1,
+        "lichess": 999
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-036.json",
+      "level": 36,
+      "count": 1000,
+      "minRating": 1367,
+      "maxRating": 1383,
+      "pieces": {
+        "q": 180,
+        "p": 181,
+        "r": 181,
+        "n": 181,
+        "k": 116,
+        "b": 161
+      },
+      "themes": {
+        "hangingPiece": 55,
+        "attraction": 55,
+        "deflection": 55,
+        "mateIn3": 51,
+        "skewer": 54,
+        "endgame": 63,
+        "quietMove": 49,
+        "promotion": 44,
+        "defensiveMove": 55,
+        "interference": 6,
+        "discoveredAttack": 55,
+        "mateIn1": 55,
+        "pin": 55,
+        "mateIn2": 55,
+        "fork": 55,
+        "trappedPiece": 54,
+        "intermezzo": 43,
+        "clearance": 12,
+        "other": 55,
+        "sacrifice": 55,
+        "zugzwang": 16,
+        "mateIn4": 3
+      },
+      "sources": {
+        "lichess": 998,
+        "stockfish": 2
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-037.json",
+      "level": 37,
+      "count": 1000,
+      "minRating": 1383,
+      "maxRating": 1398,
+      "pieces": {
+        "p": 183,
+        "n": 183,
+        "q": 183,
+        "r": 183,
+        "b": 162,
+        "k": 106
+      },
+      "themes": {
+        "defensiveMove": 56,
+        "other": 56,
+        "sacrifice": 56,
+        "attraction": 56,
+        "mateIn1": 56,
+        "endgame": 56,
+        "hangingPiece": 55,
+        "fork": 56,
+        "quietMove": 40,
+        "trappedPiece": 49,
+        "discoveredAttack": 56,
+        "intermezzo": 41,
+        "zugzwang": 18,
+        "mateIn4": 4,
+        "mateIn3": 51,
+        "deflection": 56,
+        "mateIn2": 56,
+        "skewer": 43,
+        "promotion": 46,
+        "clearance": 22,
+        "interference": 15,
+        "pin": 56
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-038.json",
+      "level": 38,
+      "count": 1000,
+      "minRating": 1398,
+      "maxRating": 1413,
+      "pieces": {
+        "r": 180,
+        "k": 119,
+        "p": 181,
+        "q": 180,
+        "n": 180,
+        "b": 160
+      },
+      "themes": {
+        "discoveredAttack": 57,
+        "defensiveMove": 57,
+        "deflection": 56,
+        "hangingPiece": 56,
+        "mateIn1": 56,
+        "mateIn2": 57,
+        "attraction": 57,
+        "zugzwang": 14,
+        "other": 56,
+        "promotion": 54,
+        "sacrifice": 57,
+        "endgame": 61,
+        "skewer": 56,
+        "fork": 56,
+        "intermezzo": 37,
+        "trappedPiece": 38,
+        "pin": 56,
+        "interference": 6,
+        "mateIn3": 39,
+        "clearance": 23,
+        "quietMove": 46,
+        "mateIn4": 5
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-039.json",
+      "level": 39,
+      "count": 1000,
+      "minRating": 1413,
+      "maxRating": 1430,
+      "pieces": {
+        "p": 180,
+        "q": 180,
+        "k": 120,
+        "r": 180,
+        "n": 180,
+        "b": 160
+      },
+      "themes": {
+        "trappedPiece": 55,
+        "deflection": 56,
+        "zugzwang": 18,
+        "mateIn3": 45,
+        "discoveredAttack": 57,
+        "attraction": 56,
+        "hangingPiece": 56,
+        "mateIn2": 56,
+        "quietMove": 47,
+        "mateIn1": 56,
+        "other": 56,
+        "defensiveMove": 56,
+        "skewer": 55,
+        "fork": 56,
+        "sacrifice": 56,
+        "pin": 56,
+        "promotion": 39,
+        "endgame": 58,
+        "intermezzo": 40,
+        "clearance": 14,
+        "interference": 9,
+        "mateIn4": 3
+      },
+      "sources": {
+        "lichess": 998,
+        "stockfish": 2
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-040.json",
+      "level": 40,
+      "count": 1000,
+      "minRating": 1430,
+      "maxRating": 1445,
+      "pieces": {
+        "p": 180,
+        "k": 120,
+        "r": 180,
+        "n": 180,
+        "b": 160,
+        "q": 180
+      },
+      "themes": {
+        "mateIn1": 53,
+        "defensiveMove": 55,
+        "attraction": 53,
+        "hangingPiece": 53,
+        "other": 54,
+        "skewer": 53,
+        "pin": 54,
+        "discoveredAttack": 54,
+        "trappedPiece": 53,
+        "deflection": 53,
+        "endgame": 55,
+        "promotion": 51,
+        "clearance": 27,
+        "intermezzo": 53,
+        "mateIn3": 39,
+        "quietMove": 53,
+        "fork": 54,
+        "sacrifice": 53,
+        "mateIn2": 53,
+        "interference": 14,
+        "zugzwang": 11,
+        "mateIn4": 2
+      },
+      "sources": {
+        "lichess": 998,
+        "stockfish": 2
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-041.json",
+      "level": 41,
+      "count": 1000,
+      "minRating": 1445,
+      "maxRating": 1461,
+      "pieces": {
+        "p": 180,
+        "b": 160,
+        "k": 119,
+        "q": 181,
+        "n": 180,
+        "r": 180
+      },
+      "themes": {
+        "discoveredAttack": 54,
+        "fork": 54,
+        "promotion": 48,
+        "trappedPiece": 50,
+        "pin": 54,
+        "endgame": 57,
+        "defensiveMove": 54,
+        "quietMove": 53,
+        "mateIn2": 55,
+        "other": 54,
+        "mateIn1": 54,
+        "hangingPiece": 54,
+        "zugzwang": 13,
+        "deflection": 54,
+        "sacrifice": 54,
+        "intermezzo": 46,
+        "attraction": 54,
+        "skewer": 54,
+        "clearance": 27,
+        "interference": 9,
+        "mateIn3": 41,
+        "mateIn4": 7
+      },
+      "sources": {
+        "lichess": 998,
+        "stockfish": 2
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-042.json",
+      "level": 42,
+      "count": 1000,
+      "minRating": 1461,
+      "maxRating": 1476,
+      "pieces": {
+        "p": 180,
+        "q": 180,
+        "b": 161,
+        "n": 180,
+        "r": 180,
+        "k": 119
+      },
+      "themes": {
+        "promotion": 54,
+        "discoveredAttack": 54,
+        "skewer": 54,
+        "sacrifice": 54,
+        "interference": 11,
+        "fork": 54,
+        "trappedPiece": 53,
+        "mateIn2": 54,
+        "mateIn1": 54,
+        "attraction": 53,
+        "mateIn3": 38,
+        "deflection": 54,
+        "pin": 54,
+        "defensiveMove": 54,
+        "hangingPiece": 54,
+        "intermezzo": 46,
+        "clearance": 27,
+        "quietMove": 54,
+        "other": 54,
+        "endgame": 55,
+        "mateIn4": 2,
+        "zugzwang": 12,
+        "mateIn5": 1
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-043.json",
+      "level": 43,
+      "count": 1000,
+      "minRating": 1476,
+      "maxRating": 1493,
+      "pieces": {
+        "k": 116,
+        "p": 181,
+        "n": 180,
+        "r": 181,
+        "b": 161,
+        "q": 181
+      },
+      "themes": {
+        "endgame": 57,
+        "quietMove": 54,
+        "attraction": 55,
+        "promotion": 54,
+        "mateIn1": 55,
+        "mateIn2": 55,
+        "pin": 55,
+        "skewer": 52,
+        "interference": 8,
+        "trappedPiece": 51,
+        "hangingPiece": 54,
+        "other": 55,
+        "deflection": 55,
+        "fork": 55,
+        "discoveredAttack": 55,
+        "mateIn3": 28,
+        "intermezzo": 43,
+        "sacrifice": 55,
+        "clearance": 21,
+        "defensiveMove": 55,
+        "zugzwang": 24,
+        "mateIn4": 4
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-044.json",
+      "level": 44,
+      "count": 1000,
+      "minRating": 1493,
+      "maxRating": 1510,
+      "pieces": {
+        "k": 120,
+        "r": 180,
+        "p": 180,
+        "q": 180,
+        "b": 160,
+        "n": 180
+      },
+      "themes": {
+        "defensiveMove": 55,
+        "trappedPiece": 52,
+        "hangingPiece": 54,
+        "promotion": 46,
+        "deflection": 55,
+        "endgame": 56,
+        "mateIn1": 55,
+        "mateIn2": 54,
+        "discoveredAttack": 54,
+        "attraction": 55,
+        "clearance": 26,
+        "pin": 55,
+        "interference": 10,
+        "other": 55,
+        "intermezzo": 32,
+        "skewer": 54,
+        "mateIn4": 10,
+        "sacrifice": 54,
+        "fork": 55,
+        "quietMove": 55,
+        "mateIn3": 40,
+        "zugzwang": 18
+      },
+      "sources": {
+        "lichess": 998,
+        "stockfish": 2
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-045.json",
+      "level": 45,
+      "count": 1000,
+      "minRating": 1510,
+      "maxRating": 1527,
+      "pieces": {
+        "k": 118,
+        "b": 161,
+        "r": 180,
+        "n": 180,
+        "q": 181,
+        "p": 180
+      },
+      "themes": {
+        "endgame": 58,
+        "skewer": 45,
+        "promotion": 53,
+        "intermezzo": 50,
+        "trappedPiece": 53,
+        "mateIn2": 54,
+        "mateIn1": 53,
+        "pin": 53,
+        "deflection": 54,
+        "sacrifice": 53,
+        "clearance": 31,
+        "hangingPiece": 54,
+        "attraction": 53,
+        "zugzwang": 15,
+        "mateIn3": 41,
+        "quietMove": 53,
+        "discoveredAttack": 54,
+        "defensiveMove": 53,
+        "fork": 53,
+        "other": 54,
+        "mateIn4": 4,
+        "interference": 9
+      },
+      "sources": {
+        "lichess": 998,
+        "stockfish": 2
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-046.json",
+      "level": 46,
+      "count": 1000,
+      "minRating": 1527,
+      "maxRating": 1543,
+      "pieces": {
+        "k": 120,
+        "b": 160,
+        "p": 180,
+        "q": 180,
+        "n": 180,
+        "r": 180
+      },
+      "themes": {
+        "mateIn3": 33,
+        "other": 55,
+        "promotion": 40,
+        "pin": 55,
+        "trappedPiece": 55,
+        "deflection": 55,
+        "fork": 55,
+        "intermezzo": 51,
+        "discoveredAttack": 55,
+        "skewer": 53,
+        "sacrifice": 55,
+        "endgame": 56,
+        "hangingPiece": 55,
+        "mateIn1": 56,
+        "zugzwang": 17,
+        "attraction": 55,
+        "clearance": 25,
+        "mateIn2": 55,
+        "defensiveMove": 55,
+        "quietMove": 55,
+        "interference": 5,
+        "mateIn4": 3,
+        "mateIn5": 1
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-047.json",
+      "level": 47,
+      "count": 1000,
+      "minRating": 1543,
+      "maxRating": 1559,
+      "pieces": {
+        "r": 180,
+        "q": 180,
+        "k": 120,
+        "b": 160,
+        "p": 180,
+        "n": 180
+      },
+      "themes": {
+        "deflection": 53,
+        "attraction": 53,
+        "defensiveMove": 54,
+        "skewer": 48,
+        "mateIn3": 44,
+        "endgame": 55,
+        "mateIn1": 53,
+        "mateIn2": 53,
+        "promotion": 53,
+        "intermezzo": 49,
+        "sacrifice": 53,
+        "clearance": 25,
+        "quietMove": 53,
+        "mateIn4": 5,
+        "trappedPiece": 53,
+        "hangingPiece": 53,
+        "pin": 53,
+        "discoveredAttack": 54,
+        "zugzwang": 19,
+        "fork": 53,
+        "other": 54,
+        "interference": 10
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-048.json",
+      "level": 48,
+      "count": 1000,
+      "minRating": 1559,
+      "maxRating": 1575,
+      "pieces": {
+        "b": 160,
+        "q": 180,
+        "n": 180,
+        "p": 180,
+        "r": 180,
+        "k": 120
+      },
+      "themes": {
+        "other": 55,
+        "attraction": 55,
+        "sacrifice": 55,
+        "pin": 56,
+        "mateIn1": 55,
+        "trappedPiece": 55,
+        "zugzwang": 23,
+        "discoveredAttack": 55,
+        "defensiveMove": 56,
+        "hangingPiece": 56,
+        "mateIn2": 56,
+        "skewer": 55,
+        "intermezzo": 42,
+        "deflection": 56,
+        "quietMove": 56,
+        "promotion": 41,
+        "endgame": 58,
+        "clearance": 14,
+        "fork": 55,
+        "mateIn3": 32,
+        "interference": 9,
+        "mateIn4": 4,
+        "mateIn5": 1
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-049.json",
+      "level": 49,
+      "count": 1000,
+      "minRating": 1575,
+      "maxRating": 1591,
+      "pieces": {
+        "b": 160,
+        "k": 120,
+        "r": 180,
+        "p": 180,
+        "q": 180,
+        "n": 180
+      },
+      "themes": {
+        "mateIn2": 55,
+        "fork": 55,
+        "defensiveMove": 56,
+        "intermezzo": 43,
+        "hangingPiece": 56,
+        "sacrifice": 55,
+        "interference": 10,
+        "attraction": 55,
+        "skewer": 51,
+        "promotion": 44,
+        "pin": 55,
+        "zugzwang": 19,
+        "discoveredAttack": 55,
+        "trappedPiece": 55,
+        "clearance": 33,
+        "quietMove": 54,
+        "deflection": 55,
+        "other": 55,
+        "endgame": 56,
+        "mateIn4": 6,
+        "mateIn1": 55,
+        "mateIn5": 1,
+        "mateIn3": 21
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-050.json",
+      "level": 50,
+      "count": 1000,
+      "minRating": 1591,
+      "maxRating": 1605,
+      "pieces": {
+        "q": 180,
+        "b": 160,
+        "p": 180,
+        "k": 120,
+        "n": 180,
+        "r": 180
+      },
+      "themes": {
+        "mateIn1": 54,
+        "fork": 55,
+        "pin": 55,
+        "endgame": 56,
+        "other": 55,
+        "sacrifice": 55,
+        "skewer": 54,
+        "defensiveMove": 55,
+        "trappedPiece": 54,
+        "zugzwang": 18,
+        "hangingPiece": 54,
+        "intermezzo": 42,
+        "quietMove": 54,
+        "promotion": 51,
+        "deflection": 55,
+        "mateIn3": 35,
+        "clearance": 23,
+        "discoveredAttack": 55,
+        "interference": 8,
+        "mateIn2": 55,
+        "attraction": 55,
+        "mateIn4": 2
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 501,
+        "w": 499
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-051.json",
+      "level": 51,
+      "count": 1000,
+      "minRating": 1605,
+      "maxRating": 1620,
+      "pieces": {
+        "r": 180,
+        "n": 180,
+        "k": 120,
+        "q": 180,
+        "b": 160,
+        "p": 180
+      },
+      "themes": {
+        "attraction": 56,
+        "clearance": 23,
+        "defensiveMove": 57,
+        "discoveredAttack": 56,
+        "quietMove": 56,
+        "trappedPiece": 56,
+        "endgame": 57,
+        "sacrifice": 57,
+        "hangingPiece": 56,
+        "mateIn2": 57,
+        "fork": 56,
+        "promotion": 39,
+        "skewer": 55,
+        "deflection": 56,
+        "other": 56,
+        "mateIn3": 27,
+        "mateIn1": 56,
+        "intermezzo": 37,
+        "pin": 57,
+        "mateIn4": 4,
+        "zugzwang": 15,
+        "interference": 11
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-052.json",
+      "level": 52,
+      "count": 1000,
+      "minRating": 1620,
+      "maxRating": 1634,
+      "pieces": {
+        "q": 180,
+        "r": 180,
+        "k": 120,
+        "p": 180,
+        "n": 180,
+        "b": 160
+      },
+      "themes": {
+        "pin": 55,
+        "mateIn3": 40,
+        "other": 54,
+        "defensiveMove": 55,
+        "quietMove": 55,
+        "trappedPiece": 53,
+        "attraction": 54,
+        "sacrifice": 54,
+        "promotion": 54,
+        "skewer": 54,
+        "fork": 55,
+        "mateIn1": 54,
+        "mateIn2": 55,
+        "endgame": 55,
+        "intermezzo": 41,
+        "hangingPiece": 54,
+        "clearance": 24,
+        "deflection": 54,
+        "discoveredAttack": 55,
+        "zugzwang": 13,
+        "interference": 10,
+        "mateIn4": 2
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-053.json",
+      "level": 53,
+      "count": 1000,
+      "minRating": 1634,
+      "maxRating": 1650,
+      "pieces": {
+        "p": 180,
+        "q": 180,
+        "b": 160,
+        "n": 180,
+        "k": 120,
+        "r": 180
+      },
+      "themes": {
+        "quietMove": 55,
+        "pin": 55,
+        "mateIn2": 54,
+        "discoveredAttack": 54,
+        "deflection": 54,
+        "skewer": 54,
+        "mateIn3": 35,
+        "sacrifice": 54,
+        "promotion": 35,
+        "other": 54,
+        "fork": 54,
+        "intermezzo": 38,
+        "zugzwang": 25,
+        "hangingPiece": 55,
+        "mateIn1": 54,
+        "attraction": 54,
+        "trappedPiece": 54,
+        "clearance": 36,
+        "defensiveMove": 55,
+        "endgame": 55,
+        "interference": 13,
+        "mateIn4": 3
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-054.json",
+      "level": 54,
+      "count": 1000,
+      "minRating": 1650,
+      "maxRating": 1664,
+      "pieces": {
+        "p": 180,
+        "q": 180,
+        "k": 120,
+        "r": 180,
+        "n": 180,
+        "b": 160
+      },
+      "themes": {
+        "quietMove": 54,
+        "sacrifice": 55,
+        "defensiveMove": 55,
+        "mateIn2": 54,
+        "fork": 54,
+        "promotion": 47,
+        "skewer": 53,
+        "mateIn3": 37,
+        "clearance": 26,
+        "attraction": 54,
+        "other": 55,
+        "discoveredAttack": 54,
+        "interference": 14,
+        "pin": 55,
+        "deflection": 54,
+        "zugzwang": 16,
+        "endgame": 55,
+        "mateIn1": 54,
+        "hangingPiece": 54,
+        "intermezzo": 46,
+        "trappedPiece": 51,
+        "mateIn4": 3
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-055.json",
+      "level": 55,
+      "count": 1000,
+      "minRating": 1664,
+      "maxRating": 1679,
+      "pieces": {
+        "n": 180,
+        "p": 180,
+        "r": 180,
+        "q": 180,
+        "k": 120,
+        "b": 160
+      },
+      "themes": {
+        "sacrifice": 55,
+        "promotion": 33,
+        "pin": 55,
+        "deflection": 55,
+        "attraction": 54,
+        "mateIn1": 55,
+        "zugzwang": 18,
+        "hangingPiece": 56,
+        "quietMove": 55,
+        "other": 55,
+        "defensiveMove": 56,
+        "skewer": 55,
+        "fork": 55,
+        "intermezzo": 47,
+        "endgame": 56,
+        "discoveredAttack": 56,
+        "mateIn2": 55,
+        "trappedPiece": 53,
+        "clearance": 28,
+        "interference": 15,
+        "mateIn3": 30,
+        "mateIn4": 3
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-056.json",
+      "level": 56,
+      "count": 1000,
+      "minRating": 1679,
+      "maxRating": 1695,
+      "pieces": {
+        "p": 180,
+        "k": 120,
+        "q": 180,
+        "b": 160,
+        "r": 180,
+        "n": 180
+      },
+      "themes": {
+        "sacrifice": 55,
+        "mateIn2": 55,
+        "hangingPiece": 55,
+        "discoveredAttack": 56,
+        "promotion": 54,
+        "quietMove": 55,
+        "attraction": 55,
+        "mateIn4": 8,
+        "fork": 55,
+        "defensiveMove": 56,
+        "mateIn1": 55,
+        "skewer": 39,
+        "clearance": 28,
+        "trappedPiece": 55,
+        "zugzwang": 23,
+        "deflection": 56,
+        "other": 55,
+        "endgame": 56,
+        "intermezzo": 39,
+        "pin": 56,
+        "mateIn3": 25,
+        "interference": 9
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-057.json",
+      "level": 57,
+      "count": 1000,
+      "minRating": 1695,
+      "maxRating": 1710,
+      "pieces": {
+        "r": 180,
+        "b": 160,
+        "k": 120,
+        "q": 180,
+        "n": 180,
+        "p": 180
+      },
+      "themes": {
+        "clearance": 29,
+        "discoveredAttack": 55,
+        "zugzwang": 26,
+        "endgame": 56,
+        "quietMove": 55,
+        "hangingPiece": 55,
+        "promotion": 46,
+        "mateIn2": 55,
+        "other": 55,
+        "mateIn1": 54,
+        "sacrifice": 55,
+        "pin": 55,
+        "attraction": 55,
+        "skewer": 42,
+        "deflection": 55,
+        "fork": 55,
+        "trappedPiece": 54,
+        "defensiveMove": 55,
+        "interference": 12,
+        "mateIn4": 6,
+        "mateIn3": 34,
+        "intermezzo": 35,
+        "mateIn5": 1
+      },
+      "sources": {
+        "lichess": 996,
+        "stockfish": 4
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-058.json",
+      "level": 58,
+      "count": 1000,
+      "minRating": 1710,
+      "maxRating": 1727,
+      "pieces": {
+        "q": 180,
+        "r": 180,
+        "p": 180,
+        "k": 120,
+        "n": 180,
+        "b": 160
+      },
+      "themes": {
+        "endgame": 59,
+        "promotion": 41,
+        "attraction": 57,
+        "mateIn2": 58,
+        "pin": 58,
+        "defensiveMove": 58,
+        "zugzwang": 18,
+        "intermezzo": 35,
+        "fork": 58,
+        "other": 58,
+        "skewer": 50,
+        "hangingPiece": 57,
+        "quietMove": 58,
+        "mateIn1": 42,
+        "sacrifice": 58,
+        "clearance": 27,
+        "mateIn3": 32,
+        "deflection": 58,
+        "discoveredAttack": 58,
+        "trappedPiece": 50,
+        "mateIn4": 4,
+        "interference": 6
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-059.json",
+      "level": 59,
+      "count": 1000,
+      "minRating": 1727,
+      "maxRating": 1743,
+      "pieces": {
+        "r": 180,
+        "q": 180,
+        "p": 180,
+        "b": 160,
+        "k": 120,
+        "n": 180
+      },
+      "themes": {
+        "quietMove": 58,
+        "endgame": 58,
+        "clearance": 34,
+        "fork": 57,
+        "defensiveMove": 58,
+        "other": 58,
+        "mateIn1": 49,
+        "pin": 57,
+        "hangingPiece": 57,
+        "mateIn3": 30,
+        "mateIn4": 8,
+        "promotion": 35,
+        "attraction": 57,
+        "intermezzo": 33,
+        "discoveredAttack": 57,
+        "trappedPiece": 57,
+        "deflection": 58,
+        "mateIn2": 57,
+        "zugzwang": 18,
+        "sacrifice": 57,
+        "mateIn5": 1,
+        "skewer": 42,
+        "interference": 4
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-060.json",
+      "level": 60,
+      "count": 1000,
+      "minRating": 1743,
+      "maxRating": 1760,
+      "pieces": {
+        "p": 180,
+        "n": 180,
+        "b": 160,
+        "k": 120,
+        "r": 180,
+        "q": 180
+      },
+      "themes": {
+        "trappedPiece": 54,
+        "mateIn1": 46,
+        "clearance": 39,
+        "skewer": 41,
+        "hangingPiece": 56,
+        "endgame": 57,
+        "other": 57,
+        "fork": 57,
+        "discoveredAttack": 57,
+        "defensiveMove": 57,
+        "mateIn2": 56,
+        "deflection": 56,
+        "mateIn3": 23,
+        "attraction": 56,
+        "sacrifice": 57,
+        "promotion": 48,
+        "intermezzo": 41,
+        "pin": 56,
+        "interference": 10,
+        "quietMove": 56,
+        "zugzwang": 14,
+        "mateIn4": 6
+      },
+      "sources": {
+        "lichess": 998,
+        "stockfish": 2
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-061.json",
+      "level": 61,
+      "count": 1000,
+      "minRating": 1760,
+      "maxRating": 1777,
+      "pieces": {
+        "n": 180,
+        "q": 180,
+        "k": 120,
+        "r": 180,
+        "b": 160,
+        "p": 180
+      },
+      "themes": {
+        "mateIn2": 54,
+        "mateIn1": 54,
+        "promotion": 51,
+        "mateIn3": 39,
+        "other": 54,
+        "skewer": 51,
+        "discoveredAttack": 55,
+        "endgame": 55,
+        "quietMove": 54,
+        "defensiveMove": 56,
+        "deflection": 55,
+        "pin": 55,
+        "attraction": 53,
+        "fork": 54,
+        "zugzwang": 19,
+        "trappedPiece": 55,
+        "hangingPiece": 53,
+        "intermezzo": 38,
+        "mateIn4": 5,
+        "sacrifice": 55,
+        "clearance": 30,
+        "interference": 5
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 501,
+        "w": 499
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-062.json",
+      "level": 62,
+      "count": 1000,
+      "minRating": 1777,
+      "maxRating": 1795,
+      "pieces": {
+        "r": 180,
+        "n": 180,
+        "k": 120,
+        "b": 160,
+        "q": 180,
+        "p": 180
+      },
+      "themes": {
+        "skewer": 47,
+        "clearance": 38,
+        "pin": 59,
+        "endgame": 59,
+        "discoveredAttack": 59,
+        "promotion": 41,
+        "mateIn2": 58,
+        "hangingPiece": 59,
+        "mateIn3": 19,
+        "attraction": 58,
+        "fork": 59,
+        "mateIn1": 34,
+        "deflection": 58,
+        "defensiveMove": 59,
+        "intermezzo": 28,
+        "other": 59,
+        "sacrifice": 58,
+        "trappedPiece": 48,
+        "interference": 15,
+        "quietMove": 58,
+        "zugzwang": 21,
+        "mateIn4": 5,
+        "mateIn5": 1
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-063.json",
+      "level": 63,
+      "count": 1000,
+      "minRating": 1795,
+      "maxRating": 1811,
+      "pieces": {
+        "q": 180,
+        "n": 180,
+        "b": 160,
+        "p": 180,
+        "r": 180,
+        "k": 120
+      },
+      "themes": {
+        "deflection": 60,
+        "quietMove": 61,
+        "endgame": 60,
+        "intermezzo": 28,
+        "discoveredAttack": 60,
+        "other": 60,
+        "defensiveMove": 61,
+        "hangingPiece": 59,
+        "mateIn3": 28,
+        "mateIn2": 60,
+        "fork": 60,
+        "trappedPiece": 41,
+        "sacrifice": 60,
+        "attraction": 60,
+        "zugzwang": 27,
+        "skewer": 45,
+        "pin": 60,
+        "promotion": 37,
+        "clearance": 32,
+        "mateIn1": 29,
+        "mateIn5": 1,
+        "interference": 8,
+        "mateIn4": 3
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-064.json",
+      "level": 64,
+      "count": 1000,
+      "minRating": 1811,
+      "maxRating": 1825,
+      "pieces": {
+        "r": 180,
+        "k": 120,
+        "q": 180,
+        "b": 160,
+        "n": 180,
+        "p": 180
+      },
+      "themes": {
+        "mateIn1": 31,
+        "quietMove": 60,
+        "endgame": 61,
+        "other": 61,
+        "attraction": 60,
+        "skewer": 51,
+        "mateIn4": 2,
+        "mateIn2": 60,
+        "trappedPiece": 54,
+        "fork": 60,
+        "sacrifice": 60,
+        "clearance": 34,
+        "hangingPiece": 59,
+        "defensiveMove": 61,
+        "pin": 61,
+        "discoveredAttack": 61,
+        "deflection": 60,
+        "promotion": 24,
+        "mateIn3": 21,
+        "zugzwang": 23,
+        "intermezzo": 26,
+        "interference": 10
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-065.json",
+      "level": 65,
+      "count": 1000,
+      "minRating": 1825,
+      "maxRating": 1843,
+      "pieces": {
+        "q": 180,
+        "b": 160,
+        "p": 180,
+        "k": 120,
+        "r": 180,
+        "n": 180
+      },
+      "themes": {
+        "attraction": 58,
+        "hangingPiece": 56,
+        "skewer": 49,
+        "discoveredAttack": 59,
+        "quietMove": 58,
+        "fork": 59,
+        "clearance": 42,
+        "intermezzo": 43,
+        "mateIn2": 58,
+        "deflection": 59,
+        "defensiveMove": 59,
+        "mateIn1": 25,
+        "other": 58,
+        "endgame": 59,
+        "sacrifice": 59,
+        "mateIn3": 34,
+        "promotion": 31,
+        "trappedPiece": 45,
+        "pin": 59,
+        "zugzwang": 23,
+        "mateIn4": 2,
+        "interference": 4,
+        "mateIn5": 1
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-066.json",
+      "level": 66,
+      "count": 1000,
+      "minRating": 1843,
+      "maxRating": 1861,
+      "pieces": {
+        "q": 180,
+        "p": 180,
+        "b": 160,
+        "r": 180,
+        "n": 180,
+        "k": 120
+      },
+      "themes": {
+        "intermezzo": 29,
+        "skewer": 46,
+        "deflection": 59,
+        "other": 59,
+        "attraction": 59,
+        "defensiveMove": 59,
+        "quietMove": 60,
+        "fork": 59,
+        "hangingPiece": 56,
+        "mateIn2": 59,
+        "sacrifice": 59,
+        "endgame": 60,
+        "pin": 59,
+        "promotion": 35,
+        "discoveredAttack": 59,
+        "trappedPiece": 51,
+        "mateIn1": 28,
+        "clearance": 32,
+        "zugzwang": 26,
+        "mateIn3": 30,
+        "interference": 13,
+        "mateIn4": 3
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-067.json",
+      "level": 67,
+      "count": 1000,
+      "minRating": 1861,
+      "maxRating": 1881,
+      "pieces": {
+        "b": 160,
+        "n": 180,
+        "r": 180,
+        "q": 180,
+        "k": 120,
+        "p": 180
+      },
+      "themes": {
+        "mateIn3": 28,
+        "other": 58,
+        "quietMove": 59,
+        "skewer": 46,
+        "defensiveMove": 59,
+        "sacrifice": 58,
+        "mateIn2": 58,
+        "intermezzo": 35,
+        "fork": 59,
+        "promotion": 39,
+        "deflection": 58,
+        "endgame": 59,
+        "zugzwang": 33,
+        "pin": 58,
+        "clearance": 43,
+        "discoveredAttack": 58,
+        "trappedPiece": 44,
+        "attraction": 58,
+        "interference": 8,
+        "hangingPiece": 58,
+        "mateIn1": 19,
+        "mateIn4": 5
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-068.json",
+      "level": 68,
+      "count": 1000,
+      "minRating": 1881,
+      "maxRating": 1900,
+      "pieces": {
+        "p": 180,
+        "k": 120,
+        "r": 180,
+        "n": 180,
+        "b": 160,
+        "q": 180
+      },
+      "themes": {
+        "quietMove": 58,
+        "endgame": 58,
+        "mateIn3": 31,
+        "defensiveMove": 57,
+        "intermezzo": 35,
+        "zugzwang": 41,
+        "sacrifice": 58,
+        "fork": 57,
+        "hangingPiece": 58,
+        "deflection": 58,
+        "discoveredAttack": 58,
+        "skewer": 43,
+        "trappedPiece": 36,
+        "pin": 58,
+        "mateIn2": 57,
+        "clearance": 47,
+        "promotion": 41,
+        "interference": 16,
+        "other": 58,
+        "attraction": 57,
+        "mateIn4": 4,
+        "mateIn1": 12,
+        "mateIn5": 2
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-069.json",
+      "level": 69,
+      "count": 1000,
+      "minRating": 1900,
+      "maxRating": 1915,
+      "pieces": {
+        "p": 180,
+        "q": 180,
+        "r": 180,
+        "n": 180,
+        "k": 120,
+        "b": 160
+      },
+      "themes": {
+        "intermezzo": 28,
+        "sacrifice": 59,
+        "trappedPiece": 33,
+        "discoveredAttack": 59,
+        "hangingPiece": 59,
+        "deflection": 59,
+        "other": 59,
+        "interference": 16,
+        "defensiveMove": 59,
+        "attraction": 58,
+        "endgame": 60,
+        "promotion": 49,
+        "quietMove": 59,
+        "pin": 59,
+        "mateIn3": 29,
+        "skewer": 53,
+        "mateIn2": 58,
+        "zugzwang": 36,
+        "clearance": 29,
+        "fork": 59,
+        "mateIn1": 12,
+        "mateIn5": 2,
+        "mateIn4": 6
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-070.json",
+      "level": 70,
+      "count": 1000,
+      "minRating": 1915,
+      "maxRating": 1930,
+      "pieces": {
+        "p": 180,
+        "q": 180,
+        "n": 180,
+        "k": 120,
+        "r": 180,
+        "b": 160
+      },
+      "themes": {
+        "promotion": 47,
+        "skewer": 36,
+        "hangingPiece": 60,
+        "fork": 60,
+        "endgame": 60,
+        "deflection": 59,
+        "mateIn2": 59,
+        "defensiveMove": 60,
+        "quietMove": 60,
+        "sacrifice": 59,
+        "discoveredAttack": 59,
+        "mateIn3": 29,
+        "clearance": 43,
+        "pin": 59,
+        "trappedPiece": 38,
+        "attraction": 59,
+        "intermezzo": 33,
+        "zugzwang": 36,
+        "other": 60,
+        "interference": 11,
+        "mateIn1": 7,
+        "mateIn4": 5,
+        "mateIn5": 1
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-071.json",
+      "level": 71,
+      "count": 1000,
+      "minRating": 1930,
+      "maxRating": 1947,
+      "pieces": {
+        "p": 180,
+        "r": 180,
+        "n": 180,
+        "b": 160,
+        "k": 120,
+        "q": 180
+      },
+      "themes": {
+        "attraction": 60,
+        "promotion": 37,
+        "endgame": 61,
+        "deflection": 60,
+        "hangingPiece": 59,
+        "skewer": 41,
+        "fork": 60,
+        "defensiveMove": 60,
+        "discoveredAttack": 60,
+        "interference": 11,
+        "other": 60,
+        "zugzwang": 34,
+        "trappedPiece": 43,
+        "clearance": 39,
+        "quietMove": 60,
+        "sacrifice": 60,
+        "mateIn2": 59,
+        "pin": 60,
+        "intermezzo": 34,
+        "mateIn3": 26,
+        "mateIn1": 10,
+        "mateIn4": 6
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-072.json",
+      "level": 72,
+      "count": 1000,
+      "minRating": 1947,
+      "maxRating": 1964,
+      "pieces": {
+        "r": 180,
+        "q": 180,
+        "n": 180,
+        "p": 180,
+        "k": 120,
+        "b": 160
+      },
+      "themes": {
+        "mateIn2": 59,
+        "promotion": 39,
+        "trappedPiece": 42,
+        "discoveredAttack": 59,
+        "pin": 59,
+        "clearance": 45,
+        "fork": 59,
+        "sacrifice": 60,
+        "defensiveMove": 59,
+        "zugzwang": 36,
+        "endgame": 60,
+        "intermezzo": 30,
+        "other": 59,
+        "mateIn3": 34,
+        "hangingPiece": 59,
+        "quietMove": 59,
+        "attraction": 58,
+        "deflection": 59,
+        "skewer": 38,
+        "interference": 10,
+        "mateIn1": 13,
+        "mateIn4": 4
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-073.json",
+      "level": 73,
+      "count": 1000,
+      "minRating": 1964,
+      "maxRating": 1980,
+      "pieces": {
+        "b": 160,
+        "q": 180,
+        "r": 180,
+        "k": 120,
+        "p": 180,
+        "n": 180
+      },
+      "themes": {
+        "endgame": 60,
+        "attraction": 59,
+        "hangingPiece": 58,
+        "discoveredAttack": 59,
+        "clearance": 45,
+        "fork": 60,
+        "promotion": 46,
+        "zugzwang": 34,
+        "other": 59,
+        "deflection": 59,
+        "intermezzo": 41,
+        "quietMove": 59,
+        "defensiveMove": 60,
+        "mateIn2": 54,
+        "sacrifice": 59,
+        "pin": 59,
+        "skewer": 38,
+        "mateIn3": 29,
+        "interference": 11,
+        "mateIn1": 8,
+        "trappedPiece": 34,
+        "mateIn4": 9
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-074.json",
+      "level": 74,
+      "count": 1000,
+      "minRating": 1981,
+      "maxRating": 1998,
+      "pieces": {
+        "p": 180,
+        "n": 180,
+        "r": 180,
+        "b": 160,
+        "q": 180,
+        "k": 120
+      },
+      "themes": {
+        "attraction": 64,
+        "mateIn2": 50,
+        "mateIn4": 5,
+        "clearance": 47,
+        "trappedPiece": 29,
+        "sacrifice": 64,
+        "hangingPiece": 64,
+        "other": 64,
+        "discoveredAttack": 64,
+        "defensiveMove": 65,
+        "deflection": 64,
+        "intermezzo": 30,
+        "pin": 64,
+        "quietMove": 64,
+        "endgame": 65,
+        "promotion": 38,
+        "interference": 10,
+        "skewer": 26,
+        "fork": 65,
+        "zugzwang": 28,
+        "mateIn1": 4,
+        "mateIn3": 25,
+        "mateIn5": 1
+      },
+      "sources": {
+        "lichess": 998,
+        "stockfish": 2
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": []
+    },
+    {
+      "file": "level-075.json",
+      "level": 75,
+      "count": 1000,
+      "minRating": 1998,
+      "maxRating": 2015,
+      "pieces": {
+        "k": 120,
+        "n": 180,
+        "p": 180,
+        "q": 180,
+        "b": 160,
+        "r": 180
+      },
+      "themes": {
+        "zugzwang": 44,
+        "sacrifice": 62,
+        "discoveredAttack": 62,
+        "mateIn3": 26,
+        "fork": 62,
+        "deflection": 62,
+        "trappedPiece": 45,
+        "hangingPiece": 55,
+        "skewer": 33,
+        "clearance": 40,
+        "defensiveMove": 62,
+        "quietMove": 61,
+        "attraction": 61,
+        "pin": 62,
+        "other": 62,
+        "mateIn2": 47,
+        "endgame": 63,
+        "intermezzo": 25,
+        "promotion": 46,
+        "interference": 12,
+        "mateIn1": 6,
+        "mateIn4": 1,
+        "mateIn5": 1
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-076.json",
+      "level": 76,
+      "count": 1000,
+      "minRating": 2015,
+      "maxRating": 2034,
+      "pieces": {
+        "p": 180,
+        "k": 120,
+        "r": 180,
+        "q": 180,
+        "n": 180,
+        "b": 160
+      },
+      "themes": {
+        "mateIn5": 4,
+        "hangingPiece": 62,
+        "discoveredAttack": 62,
+        "zugzwang": 40,
+        "clearance": 32,
+        "fork": 63,
+        "mateIn2": 56,
+        "trappedPiece": 26,
+        "skewer": 34,
+        "sacrifice": 63,
+        "other": 63,
+        "defensiveMove": 63,
+        "endgame": 63,
+        "attraction": 62,
+        "intermezzo": 30,
+        "quietMove": 63,
+        "interference": 15,
+        "deflection": 63,
+        "promotion": 44,
+        "pin": 62,
+        "mateIn3": 20,
+        "mateIn4": 7,
+        "mateIn1": 3
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-077.json",
+      "level": 77,
+      "count": 1000,
+      "minRating": 2034,
+      "maxRating": 2053,
+      "pieces": {
+        "p": 180,
+        "b": 160,
+        "k": 120,
+        "r": 180,
+        "q": 180,
+        "n": 180
+      },
+      "themes": {
+        "promotion": 31,
+        "pin": 64,
+        "sacrifice": 64,
+        "discoveredAttack": 64,
+        "defensiveMove": 64,
+        "skewer": 42,
+        "trappedPiece": 32,
+        "other": 64,
+        "attraction": 64,
+        "fork": 64,
+        "mateIn4": 6,
+        "mateIn3": 21,
+        "endgame": 64,
+        "intermezzo": 25,
+        "hangingPiece": 63,
+        "mateIn2": 46,
+        "quietMove": 64,
+        "deflection": 64,
+        "zugzwang": 25,
+        "clearance": 57,
+        "interference": 10,
+        "mateIn1": 2
+      },
+      "sources": {
+        "lichess": 998,
+        "stockfish": 2
+      },
+      "sides": {
+        "b": 501,
+        "w": 499
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-078.json",
+      "level": 78,
+      "count": 1000,
+      "minRating": 2053,
+      "maxRating": 2070,
+      "pieces": {
+        "r": 180,
+        "n": 180,
+        "p": 180,
+        "q": 180,
+        "b": 160,
+        "k": 120
+      },
+      "themes": {
+        "discoveredAttack": 67,
+        "pin": 67,
+        "sacrifice": 66,
+        "promotion": 27,
+        "endgame": 67,
+        "mateIn2": 38,
+        "attraction": 67,
+        "mateIn3": 20,
+        "mateIn1": 3,
+        "fork": 67,
+        "defensiveMove": 67,
+        "clearance": 48,
+        "hangingPiece": 66,
+        "skewer": 38,
+        "quietMove": 66,
+        "zugzwang": 30,
+        "other": 67,
+        "deflection": 66,
+        "trappedPiece": 22,
+        "interference": 10,
+        "mateIn4": 4,
+        "mateIn5": 2,
+        "intermezzo": 25
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-079.json",
+      "level": 79,
+      "count": 1000,
+      "minRating": 2070,
+      "maxRating": 2087,
+      "pieces": {
+        "q": 180,
+        "k": 120,
+        "p": 180,
+        "b": 160,
+        "r": 180,
+        "n": 180
+      },
+      "themes": {
+        "hangingPiece": 63,
+        "other": 63,
+        "pin": 63,
+        "intermezzo": 40,
+        "trappedPiece": 34,
+        "discoveredAttack": 63,
+        "attraction": 63,
+        "endgame": 64,
+        "zugzwang": 35,
+        "defensiveMove": 63,
+        "quietMove": 64,
+        "fork": 63,
+        "deflection": 63,
+        "promotion": 39,
+        "sacrifice": 62,
+        "clearance": 44,
+        "skewer": 45,
+        "mateIn2": 36,
+        "interference": 9,
+        "mateIn3": 20,
+        "mateIn4": 3,
+        "mateIn1": 1
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-080.json",
+      "level": 80,
+      "count": 1000,
+      "minRating": 2087,
+      "maxRating": 2105,
+      "pieces": {
+        "n": 180,
+        "q": 180,
+        "r": 180,
+        "b": 160,
+        "k": 120,
+        "p": 180
+      },
+      "themes": {
+        "other": 65,
+        "discoveredAttack": 65,
+        "quietMove": 65,
+        "sacrifice": 65,
+        "fork": 64,
+        "skewer": 38,
+        "intermezzo": 36,
+        "attraction": 64,
+        "clearance": 41,
+        "zugzwang": 32,
+        "mateIn3": 20,
+        "mateIn2": 30,
+        "defensiveMove": 65,
+        "deflection": 65,
+        "pin": 64,
+        "hangingPiece": 61,
+        "endgame": 65,
+        "trappedPiece": 28,
+        "interference": 18,
+        "promotion": 40,
+        "mateIn4": 7,
+        "mateIn1": 2
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-081.json",
+      "level": 81,
+      "count": 1000,
+      "minRating": 2105,
+      "maxRating": 2126,
+      "pieces": {
+        "b": 160,
+        "k": 120,
+        "r": 180,
+        "q": 180,
+        "p": 180,
+        "n": 180
+      },
+      "themes": {
+        "other": 66,
+        "hangingPiece": 52,
+        "quietMove": 67,
+        "fork": 66,
+        "attraction": 65,
+        "discoveredAttack": 67,
+        "defensiveMove": 67,
+        "sacrifice": 66,
+        "intermezzo": 22,
+        "deflection": 66,
+        "endgame": 66,
+        "promotion": 39,
+        "mateIn2": 30,
+        "interference": 13,
+        "clearance": 51,
+        "zugzwang": 24,
+        "trappedPiece": 33,
+        "skewer": 44,
+        "pin": 66,
+        "mateIn3": 19,
+        "mateIn4": 8,
+        "mateIn1": 2,
+        "mateIn5": 1
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-082.json",
+      "level": 82,
+      "count": 1000,
+      "minRating": 2126,
+      "maxRating": 2148,
+      "pieces": {
+        "b": 160,
+        "n": 180,
+        "k": 120,
+        "r": 180,
+        "p": 180,
+        "q": 180
+      },
+      "themes": {
+        "discoveredAttack": 67,
+        "deflection": 66,
+        "intermezzo": 30,
+        "other": 67,
+        "defensiveMove": 67,
+        "endgame": 67,
+        "mateIn2": 23,
+        "interference": 10,
+        "quietMove": 67,
+        "zugzwang": 31,
+        "skewer": 38,
+        "fork": 67,
+        "promotion": 48,
+        "trappedPiece": 21,
+        "mateIn1": 4,
+        "sacrifice": 67,
+        "pin": 66,
+        "hangingPiece": 42,
+        "attraction": 67,
+        "clearance": 52,
+        "mateIn4": 14,
+        "mateIn3": 18,
+        "mateIn5": 1
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 501,
+        "b": 499
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-083.json",
+      "level": 83,
+      "count": 1000,
+      "minRating": 2148,
+      "maxRating": 2170,
+      "pieces": {
+        "n": 180,
+        "r": 180,
+        "k": 120,
+        "b": 160,
+        "q": 180,
+        "p": 180
+      },
+      "themes": {
+        "attraction": 71,
+        "pin": 71,
+        "endgame": 72,
+        "zugzwang": 39,
+        "discoveredAttack": 72,
+        "clearance": 47,
+        "other": 71,
+        "sacrifice": 71,
+        "fork": 71,
+        "quietMove": 72,
+        "defensiveMove": 71,
+        "hangingPiece": 45,
+        "mateIn4": 5,
+        "deflection": 72,
+        "promotion": 38,
+        "skewer": 23,
+        "mateIn3": 8,
+        "interference": 7,
+        "trappedPiece": 28,
+        "intermezzo": 27,
+        "mateIn2": 17,
+        "mateIn1": 2
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-084.json",
+      "level": 84,
+      "count": 1000,
+      "minRating": 2170,
+      "maxRating": 2191,
+      "pieces": {
+        "r": 180,
+        "p": 180,
+        "q": 180,
+        "n": 180,
+        "k": 120,
+        "b": 160
+      },
+      "themes": {
+        "skewer": 40,
+        "clearance": 53,
+        "zugzwang": 39,
+        "fork": 72,
+        "attraction": 71,
+        "quietMove": 71,
+        "trappedPiece": 18,
+        "hangingPiece": 44,
+        "pin": 72,
+        "defensiveMove": 71,
+        "discoveredAttack": 71,
+        "sacrifice": 72,
+        "promotion": 38,
+        "endgame": 72,
+        "interference": 10,
+        "mateIn2": 11,
+        "other": 72,
+        "deflection": 71,
+        "intermezzo": 16,
+        "mateIn5": 4,
+        "mateIn4": 5,
+        "mateIn3": 7
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-085.json",
+      "level": 85,
+      "count": 1000,
+      "minRating": 2191,
+      "maxRating": 2212,
+      "pieces": {
+        "p": 180,
+        "r": 180,
+        "b": 160,
+        "n": 180,
+        "q": 180,
+        "k": 120
+      },
+      "themes": {
+        "deflection": 70,
+        "skewer": 42,
+        "other": 70,
+        "attraction": 70,
+        "fork": 71,
+        "endgame": 70,
+        "discoveredAttack": 70,
+        "defensiveMove": 70,
+        "zugzwang": 34,
+        "quietMove": 70,
+        "mateIn2": 11,
+        "promotion": 42,
+        "pin": 70,
+        "hangingPiece": 49,
+        "interference": 13,
+        "sacrifice": 70,
+        "clearance": 49,
+        "trappedPiece": 23,
+        "intermezzo": 24,
+        "mateIn4": 3,
+        "mateIn3": 8,
+        "mateIn1": 1
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-086.json",
+      "level": 86,
+      "count": 1000,
+      "minRating": 2212,
+      "maxRating": 2235,
+      "pieces": {
+        "q": 180,
+        "r": 180,
+        "n": 180,
+        "b": 160,
+        "k": 120,
+        "p": 180
+      },
+      "themes": {
+        "zugzwang": 38,
+        "deflection": 69,
+        "defensiveMove": 70,
+        "other": 70,
+        "hangingPiece": 47,
+        "discoveredAttack": 70,
+        "endgame": 70,
+        "pin": 70,
+        "attraction": 69,
+        "sacrifice": 69,
+        "quietMove": 69,
+        "promotion": 39,
+        "clearance": 55,
+        "interference": 18,
+        "skewer": 29,
+        "fork": 69,
+        "intermezzo": 30,
+        "trappedPiece": 19,
+        "mateIn2": 11,
+        "mateIn3": 12,
+        "mateIn5": 2,
+        "mateIn4": 5
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-087.json",
+      "level": 87,
+      "count": 1000,
+      "minRating": 2235,
+      "maxRating": 2260,
+      "pieces": {
+        "n": 180,
+        "b": 160,
+        "k": 120,
+        "p": 180,
+        "r": 180,
+        "q": 180
+      },
+      "themes": {
+        "mateIn2": 18,
+        "other": 71,
+        "endgame": 71,
+        "quietMove": 71,
+        "deflection": 71,
+        "clearance": 52,
+        "zugzwang": 39,
+        "pin": 71,
+        "discoveredAttack": 71,
+        "intermezzo": 22,
+        "fork": 72,
+        "sacrifice": 71,
+        "skewer": 34,
+        "defensiveMove": 71,
+        "attraction": 70,
+        "hangingPiece": 38,
+        "promotion": 41,
+        "mateIn3": 13,
+        "interference": 13,
+        "trappedPiece": 17,
+        "mateIn5": 2,
+        "mateIn4": 1
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-088.json",
+      "level": 88,
+      "count": 1000,
+      "minRating": 2260,
+      "maxRating": 2286,
+      "pieces": {
+        "b": 160,
+        "r": 180,
+        "p": 180,
+        "q": 180,
+        "k": 120,
+        "n": 180
+      },
+      "themes": {
+        "discoveredAttack": 69,
+        "deflection": 69,
+        "attraction": 69,
+        "endgame": 70,
+        "pin": 70,
+        "fork": 70,
+        "sacrifice": 70,
+        "other": 70,
+        "clearance": 47,
+        "defensiveMove": 70,
+        "trappedPiece": 34,
+        "quietMove": 69,
+        "intermezzo": 29,
+        "promotion": 47,
+        "skewer": 26,
+        "mateIn5": 3,
+        "mateIn4": 4,
+        "hangingPiece": 57,
+        "zugzwang": 33,
+        "interference": 7,
+        "mateIn3": 13,
+        "mateIn2": 4
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-089.json",
+      "level": 89,
+      "count": 1000,
+      "minRating": 2286,
+      "maxRating": 2311,
+      "pieces": {
+        "k": 120,
+        "r": 180,
+        "n": 180,
+        "p": 180,
+        "q": 180,
+        "b": 160
+      },
+      "themes": {
+        "pin": 71,
+        "skewer": 49,
+        "defensiveMove": 71,
+        "deflection": 70,
+        "quietMove": 70,
+        "fork": 71,
+        "attraction": 53,
+        "sacrifice": 71,
+        "zugzwang": 31,
+        "discoveredAttack": 69,
+        "endgame": 71,
+        "trappedPiece": 20,
+        "hangingPiece": 53,
+        "clearance": 51,
+        "promotion": 55,
+        "other": 71,
+        "mateIn3": 16,
+        "intermezzo": 23,
+        "mateIn4": 4,
+        "interference": 8,
+        "mateIn5": 1,
+        "mateIn2": 1
+      },
+      "sources": {
+        "lichess": 999,
+        "stockfish": 1
+      },
+      "sides": {
+        "w": 501,
+        "b": 499
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-090.json",
+      "level": 90,
+      "count": 1000,
+      "minRating": 2311,
+      "maxRating": 2338,
+      "pieces": {
+        "b": 160,
+        "p": 180,
+        "n": 180,
+        "k": 120,
+        "r": 180,
+        "q": 180
+      },
+      "themes": {
+        "attraction": 72,
+        "endgame": 73,
+        "defensiveMove": 73,
+        "promotion": 36,
+        "trappedPiece": 26,
+        "discoveredAttack": 72,
+        "deflection": 73,
+        "sacrifice": 73,
+        "skewer": 25,
+        "hangingPiece": 59,
+        "quietMove": 73,
+        "mateIn4": 7,
+        "other": 73,
+        "intermezzo": 19,
+        "fork": 73,
+        "zugzwang": 40,
+        "clearance": 40,
+        "pin": 73,
+        "interference": 5,
+        "mateIn3": 6,
+        "mateIn2": 9
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-091.json",
+      "level": 91,
+      "count": 1000,
+      "minRating": 2338,
+      "maxRating": 2366,
+      "pieces": {
+        "q": 180,
+        "p": 180,
+        "r": 180,
+        "b": 160,
+        "k": 120,
+        "n": 180
+      },
+      "themes": {
+        "pin": 71,
+        "attraction": 68,
+        "sacrifice": 70,
+        "fork": 70,
+        "other": 71,
+        "discoveredAttack": 64,
+        "clearance": 70,
+        "deflection": 71,
+        "quietMove": 71,
+        "mateIn2": 7,
+        "endgame": 70,
+        "intermezzo": 26,
+        "interference": 13,
+        "zugzwang": 48,
+        "trappedPiece": 13,
+        "defensiveMove": 71,
+        "hangingPiece": 37,
+        "promotion": 39,
+        "skewer": 37,
+        "mateIn4": 4,
+        "mateIn3": 8,
+        "mateIn5": 1
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-092.json",
+      "level": 92,
+      "count": 1000,
+      "minRating": 2366,
+      "maxRating": 2399,
+      "pieces": {
+        "r": 180,
+        "p": 180,
+        "q": 180,
+        "k": 120,
+        "n": 180,
+        "b": 160
+      },
+      "themes": {
+        "other": 74,
+        "trappedPiece": 13,
+        "deflection": 73,
+        "pin": 74,
+        "sacrifice": 74,
+        "zugzwang": 47,
+        "fork": 74,
+        "attraction": 67,
+        "promotion": 34,
+        "clearance": 62,
+        "mateIn2": 5,
+        "endgame": 74,
+        "defensiveMove": 73,
+        "hangingPiece": 42,
+        "interference": 8,
+        "quietMove": 74,
+        "mateIn3": 10,
+        "skewer": 34,
+        "mateIn1": 1,
+        "discoveredAttack": 60,
+        "mateIn4": 5,
+        "intermezzo": 20,
+        "mateIn5": 2
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-093.json",
+      "level": 93,
+      "count": 1000,
+      "minRating": 2399,
+      "maxRating": 2435,
+      "pieces": {
+        "n": 180,
+        "b": 160,
+        "r": 180,
+        "k": 120,
+        "p": 180,
+        "q": 180
+      },
+      "themes": {
+        "pin": 78,
+        "hangingPiece": 45,
+        "zugzwang": 38,
+        "sacrifice": 77,
+        "deflection": 77,
+        "other": 78,
+        "endgame": 78,
+        "clearance": 62,
+        "attraction": 67,
+        "defensiveMove": 78,
+        "skewer": 31,
+        "promotion": 27,
+        "quietMove": 78,
+        "fork": 78,
+        "mateIn5": 2,
+        "discoveredAttack": 55,
+        "trappedPiece": 18,
+        "intermezzo": 15,
+        "interference": 8,
+        "mateIn3": 6,
+        "mateIn2": 2,
+        "mateIn4": 2
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 501,
+        "b": 499
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-094.json",
+      "level": 94,
+      "count": 1000,
+      "minRating": 2435,
+      "maxRating": 2472,
+      "pieces": {
+        "r": 180,
+        "p": 180,
+        "q": 180,
+        "n": 180,
+        "k": 120,
+        "b": 160
+      },
+      "themes": {
+        "attraction": 75,
+        "skewer": 31,
+        "pin": 76,
+        "clearance": 64,
+        "zugzwang": 36,
+        "endgame": 76,
+        "deflection": 72,
+        "other": 76,
+        "hangingPiece": 38,
+        "fork": 75,
+        "discoveredAttack": 66,
+        "quietMove": 76,
+        "sacrifice": 75,
+        "defensiveMove": 76,
+        "trappedPiece": 18,
+        "intermezzo": 12,
+        "interference": 10,
+        "promotion": 43,
+        "mateIn3": 2,
+        "mateIn5": 1,
+        "mateIn4": 2
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-095.json",
+      "level": 95,
+      "count": 1000,
+      "minRating": 2472,
+      "maxRating": 2513,
+      "pieces": {
+        "r": 180,
+        "k": 120,
+        "p": 180,
+        "b": 160,
+        "q": 180,
+        "n": 180
+      },
+      "themes": {
+        "skewer": 38,
+        "endgame": 74,
+        "attraction": 71,
+        "fork": 74,
+        "other": 74,
+        "pin": 74,
+        "discoveredAttack": 64,
+        "clearance": 72,
+        "promotion": 36,
+        "deflection": 75,
+        "defensiveMove": 74,
+        "quietMove": 75,
+        "hangingPiece": 40,
+        "zugzwang": 35,
+        "sacrifice": 74,
+        "trappedPiece": 13,
+        "mateIn4": 4,
+        "intermezzo": 16,
+        "interference": 9,
+        "mateIn3": 5,
+        "mateIn5": 2,
+        "mateIn2": 1
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-096.json",
+      "level": 96,
+      "count": 1000,
+      "minRating": 2513,
+      "maxRating": 2568,
+      "pieces": {
+        "k": 120,
+        "r": 180,
+        "n": 180,
+        "p": 180,
+        "q": 180,
+        "b": 160
+      },
+      "themes": {
+        "quietMove": 78,
+        "deflection": 78,
+        "other": 79,
+        "fork": 79,
+        "sacrifice": 78,
+        "discoveredAttack": 48,
+        "intermezzo": 21,
+        "defensiveMove": 78,
+        "clearance": 77,
+        "pin": 78,
+        "promotion": 43,
+        "hangingPiece": 31,
+        "endgame": 78,
+        "trappedPiece": 14,
+        "attraction": 68,
+        "skewer": 27,
+        "zugzwang": 29,
+        "interference": 9,
+        "mateIn3": 2,
+        "mateIn5": 1,
+        "mateIn4": 3,
+        "mateIn2": 1
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-097.json",
+      "level": 97,
+      "count": 1000,
+      "minRating": 2568,
+      "maxRating": 2632,
+      "pieces": {
+        "p": 180,
+        "q": 180,
+        "b": 160,
+        "k": 120,
+        "r": 180,
+        "n": 180
+      },
+      "themes": {
+        "deflection": 78,
+        "endgame": 79,
+        "fork": 79,
+        "zugzwang": 39,
+        "quietMove": 79,
+        "sacrifice": 79,
+        "pin": 79,
+        "defensiveMove": 79,
+        "interference": 3,
+        "discoveredAttack": 59,
+        "clearance": 74,
+        "other": 79,
+        "intermezzo": 16,
+        "promotion": 36,
+        "attraction": 62,
+        "skewer": 33,
+        "mateIn4": 2,
+        "hangingPiece": 29,
+        "trappedPiece": 8,
+        "mateIn5": 4,
+        "mateIn3": 4
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-098.json",
+      "level": 98,
+      "count": 1000,
+      "minRating": 2632,
+      "maxRating": 2693,
+      "pieces": {
+        "n": 180,
+        "b": 160,
+        "p": 180,
+        "r": 180,
+        "q": 180,
+        "k": 120
+      },
+      "themes": {
+        "hangingPiece": 27,
+        "defensiveMove": 80,
+        "endgame": 79,
+        "discoveredAttack": 61,
+        "intermezzo": 19,
+        "other": 80,
+        "pin": 80,
+        "deflection": 79,
+        "clearance": 79,
+        "fork": 80,
+        "sacrifice": 80,
+        "attraction": 56,
+        "zugzwang": 36,
+        "quietMove": 80,
+        "skewer": 30,
+        "promotion": 27,
+        "interference": 5,
+        "mateIn5": 2,
+        "trappedPiece": 17,
+        "mateIn4": 2,
+        "mateIn3": 1
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-099.json",
+      "level": 99,
+      "count": 1000,
+      "minRating": 2693,
+      "maxRating": 2761,
+      "pieces": {
+        "b": 160,
+        "q": 180,
+        "r": 180,
+        "k": 120,
+        "p": 180,
+        "n": 180
+      },
+      "themes": {
+        "fork": 81,
+        "pin": 80,
+        "sacrifice": 81,
+        "attraction": 61,
+        "hangingPiece": 25,
+        "defensiveMove": 81,
+        "quietMove": 80,
+        "discoveredAttack": 41,
+        "clearance": 80,
+        "trappedPiece": 7,
+        "endgame": 80,
+        "other": 80,
+        "deflection": 80,
+        "intermezzo": 12,
+        "promotion": 47,
+        "zugzwang": 45,
+        "skewer": 27,
+        "mateIn3": 3,
+        "mateIn5": 2,
+        "interference": 7
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "b": 500,
+        "w": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    },
+    {
+      "file": "level-100.json",
+      "level": 100,
+      "count": 1000,
+      "minRating": 2761,
+      "maxRating": 3079,
+      "pieces": {
+        "p": 180,
+        "k": 120,
+        "r": 180,
+        "q": 180,
+        "b": 160,
+        "n": 180
+      },
+      "themes": {
+        "zugzwang": 43,
+        "clearance": 82,
+        "other": 83,
+        "defensiveMove": 83,
+        "sacrifice": 83,
+        "hangingPiece": 28,
+        "deflection": 82,
+        "fork": 83,
+        "pin": 83,
+        "quietMove": 83,
+        "attraction": 42,
+        "endgame": 84,
+        "trappedPiece": 11,
+        "discoveredAttack": 51,
+        "promotion": 39,
+        "skewer": 27,
+        "interference": 6,
+        "intermezzo": 7
+      },
+      "sources": {
+        "lichess": 1000
+      },
+      "sides": {
+        "w": 500,
+        "b": 500
+      },
+      "warnings": [
+        "Rating tie at level boundary"
+      ]
+    }
+  ],
+  "levelsWithWarnings": 95,
+  "ratingOrderValid": true
+}
